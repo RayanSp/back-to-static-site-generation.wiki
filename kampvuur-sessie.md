@@ -2,6 +2,11 @@ Wij zijn bij elkaar gekomen en hebben met elkaar een kampvuur sessie gehouden.
 Dit ging als volgt:
 
 
+# Mijn bevindingen 
+
+Zelf vond ik het een prima samenwerking, maar was er zeker ruimte voor verbetering. Iedereen was meer met zijn eigen ding bezig en er werd weinig gecommuniceerd betreft ons project. Daarom zijn wij dagelijks standups gaan doen, dit zorgt voor een betere samenwerking en op deze manier werk je ook efficiënter. 
+
+Door het doen van de standups werken wij ook effectief, tijdens de standups bespreken we waar iedereen mee bezig is, wat ze gaan doen en of iemand nog hulp nodig heeft. Op deze manier werken wij dus doelgericht. 
 
 # Feedback voor David
 ## --Mohamed-- 
